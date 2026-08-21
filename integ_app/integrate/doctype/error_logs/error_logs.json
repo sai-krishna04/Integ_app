@@ -1,0 +1,154 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "format:LOG-{####}",
+ "creation": "2026-08-13 17:15:13.790206",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "otp_logs_section",
+  "purchase_invoice",
+  "bank_acc",
+  "reciever_acc",
+  "amount",
+  "unique_id",
+  "entered_otp",
+  "acc_phone",
+  "time",
+  "msg",
+  "otp_status",
+  "payment_logs_section",
+  "pay_status",
+  "transaction_id",
+  "pay_type",
+  "bank_response",
+  "bank_msg",
+  "pay_time"
+ ],
+ "fields": [
+  {
+   "fieldname": "purchase_invoice",
+   "fieldtype": "Data",
+   "label": "Purchase Invoice"
+  },
+  {
+   "fieldname": "bank_acc",
+   "fieldtype": "Data",
+   "label": "Bank Account"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount"
+  },
+  {
+   "fieldname": "unique_id",
+   "fieldtype": "Data",
+   "label": "Unique Id"
+  },
+  {
+   "fieldname": "entered_otp",
+   "fieldtype": "Data",
+   "label": "Entered OTP"
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Datetime",
+   "label": "Occured on"
+  },
+  {
+   "fieldname": "msg",
+   "fieldtype": "Small Text",
+   "label": "Message"
+  },
+  {
+   "fieldname": "otp_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "OTP Status",
+   "options": "Success\nFailed"
+  },
+  {
+   "fieldname": "acc_phone",
+   "fieldtype": "Phone",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "reciever_acc",
+   "fieldtype": "Data",
+   "label": "Reciever Account"
+  },
+  {
+   "fieldname": "pay_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Payment Status",
+   "options": "COMPLETED\nFailed\nPending"
+  },
+  {
+   "fieldname": "otp_logs_section",
+   "fieldtype": "Section Break",
+   "label": "OTP LOGS"
+  },
+  {
+   "fieldname": "payment_logs_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Logs"
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID"
+  },
+  {
+   "fieldname": "pay_type",
+   "fieldtype": "Select",
+   "label": "Payment TYpe",
+   "options": "\nRTGS\nNEFT\nIMPS\nUPI"
+  },
+  {
+   "fieldname": "bank_response",
+   "fieldtype": "Data",
+   "label": "Bank Response Code"
+  },
+  {
+   "fieldname": "bank_msg",
+   "fieldtype": "Small Text",
+   "label": "Bank response Message"
+  },
+  {
+   "fieldname": "pay_time",
+   "fieldtype": "Datetime",
+   "label": "Payment Time"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-20 11:19:48.151803",
+ "modified_by": "Administrator",
+ "module": "Integrate",
+ "name": "Error Logs",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
